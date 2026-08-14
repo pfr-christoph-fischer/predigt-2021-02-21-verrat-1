@@ -9,7 +9,7 @@ series: Passionszeit 2021
 summary: "Wie konnte Judas, der sprichwörtliche Verräter, nur so untreu sein. Mir wäre das sicher nicht passiert! Oder doch? Und wenn ja, was wäre, wenn ich Gott genausowenig die Treue halten würde? Eine Begegnung mit dem, der dem Verräter das Brot reicht... [Kurzversion für den Telefongottesdienst]"
 source: pfarrplaner
 source_id: "26@www.pfarrplaner.de"
-cover: cover.jpg
+cover: verrat-1.jpg
 cover_alt: "Titelbild zur Predigt \"Verrat\"."
 legacy_id: 26
 events:
